@@ -5,7 +5,7 @@ An end-to-end machine-learning project that predicts whether an e-commerce visit
 
 > **Author:** Himanshu Reballiwar · Data Science Internship (Internmo) · Project ID `PROJ-ECOM-260629`
 >
-> **Live dashboard:** *paste your Streamlit link here* · **GitHub:** *paste your repository link here*
+> **Live dashboard:** https://himanshureballiwar-05-purchase-intent-xai-dashboardapp-jp89i9.streamlit.app · **GitHub:** https://github.com/himanshureballiwar-05/purchase-intent-xai
 
 ## Headline results (held-out test set, 2,400 sessions, 15.7% buyers)
 
